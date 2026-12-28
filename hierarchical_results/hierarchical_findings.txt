@@ -1,0 +1,27 @@
+
+CEREAL PRODUCT SEGMENTATION
+============================================
+
+Algorithm: Hierarchical
+
+Original records: 74
+Cereal products analyzed: 74
+Nutritional features: 5
+Missing values imputed: 1
+
+Original dimensions: 5
+Visualization dimensions: 2
+PCA explained variance: 62.66%
+
+Number of clusters: 2
+Noise products: 0
+Coverage: 100.00%
+
+Silhouette Score:
+0.3969
+
+Davies-Bouldin Index:
+0.4373
+
+Calinski-Harabasz Score:
+4.2668

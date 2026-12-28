@@ -1,0 +1,75 @@
+cereal name,manufacturer,calories,protein (g),fat,sugars,vitamin and minerals,Cluster
+100%_Bran,Nabisco,70.0,4.0,1.0,6.0,25.0,0
+100%_Natural_Bran,Quaker Oats,120.0,3.0,5.0,8.0,0.0,1
+All-Bran,Kelloggs,70.0,4.0,1.0,5.0,25.0,0
+All-Bran_with_Extra_Fiber,Kelloggs,50.0,4.0,0.0,0.0,25.0,0
+Almond_Delight,Ralston Purina,110.0,2.0,2.0,8.0,25.0,0
+Apple_Cinnamon_Cheerios,General Mills,110.0,2.0,2.0,10.0,25.0,0
+Apple_Jacks,Kelloggs,110.0,2.0,0.0,14.0,25.0,0
+Basic_4,General Mills,130.0,3.0,2.0,8.0,25.0,0
+Bran_Chex,Ralston Purina,90.0,2.0,1.0,6.0,25.0,0
+Bran_Flakes,Post,90.0,3.0,0.0,5.0,25.0,0
+Cap'n'Crunch,Quaker Oats,120.0,1.0,2.0,12.0,25.0,0
+Cheerios,General Mills,110.0,6.0,2.0,1.0,25.0,0
+Cinnamon_Toast_Crunch,General Mills,120.0,1.0,3.0,9.0,25.0,0
+Clusters,General Mills,110.0,3.0,2.0,7.0,25.0,0
+Cocoa_Puffs,General Mills,110.0,1.0,1.0,13.0,25.0,0
+Corn_Chex,Ralston Purina,110.0,2.0,0.0,3.0,25.0,0
+Corn_Flakes,Kelloggs,100.0,2.0,0.0,2.0,25.0,0
+Corn_Pops,Kelloggs,110.0,1.0,0.0,12.0,25.0,0
+Count_Chocula,General Mills,110.0,1.0,1.0,13.0,25.0,0
+Cracklin'_Oat_Bran,Kelloggs,110.0,3.0,3.0,7.0,25.0,0
+Cream_of_Wheat_(Quick),Nabisco,100.0,3.0,0.0,0.0,0.0,0
+Crispix,Kelloggs,110.0,2.0,0.0,3.0,25.0,0
+Crispy_Wheat_&_Raisins,General Mills,100.0,2.0,1.0,10.0,25.0,0
+Double_Chex,Ralston Purina,100.0,2.0,0.0,5.0,25.0,0
+Froot_Loops,Kelloggs,110.0,2.0,1.0,13.0,25.0,0
+Frosted_Flakes,Kelloggs,110.0,1.0,0.0,11.0,25.0,0
+Frosted_Mini-Wheats,Kelloggs,100.0,3.0,0.0,7.0,25.0,0
+Fruitful_Bran,Kelloggs,120.0,3.0,0.0,12.0,25.0,0
+Fruity_Pebbles,Post,110.0,1.0,1.0,12.0,25.0,0
+Golden_Crisp,Post,100.0,2.0,0.0,15.0,25.0,0
+Golden_Grahams,General Mills,110.0,1.0,1.0,9.0,25.0,0
+Grape_Nuts_Flakes,Post,100.0,3.0,1.0,5.0,25.0,0
+Grape-Nuts,Post,110.0,3.0,0.0,3.0,25.0,0
+Great_Grains_Pecan,Post,120.0,3.0,3.0,4.0,25.0,0
+Honey_Graham_Ohs,Quaker Oats,120.0,1.0,2.0,11.0,25.0,0
+Honey_Nut_Cheerios,General Mills,110.0,3.0,1.0,10.0,25.0,0
+Honey-comb,Post,110.0,1.0,0.0,11.0,25.0,0
+Just_Right_Crunchy__Nuggets,Kelloggs,110.0,2.0,1.0,6.0,100.0,0
+Just_Right_Fruit_&_Nut,Kelloggs,140.0,3.0,1.0,9.0,100.0,0
+Kix,General Mills,110.0,2.0,1.0,3.0,25.0,0
+Life,Quaker Oats,100.0,4.0,2.0,6.0,25.0,0
+Lucky_Charms,General Mills,110.0,2.0,1.0,12.0,25.0,0
+Maypo,American Home Food Products,100.0,4.0,1.0,3.0,25.0,0
+Mueslix_Crispy_Blend,Kelloggs,160.0,3.0,2.0,13.0,25.0,0
+Multi-Grain_Cheerios,General Mills,100.0,2.0,1.0,6.0,25.0,0
+Nut&Honey_Crunch,Kelloggs,120.0,2.0,1.0,9.0,25.0,0
+Nutri-Grain_Almond-Raisin,Kelloggs,140.0,3.0,2.0,7.0,25.0,0
+Nutri-grain_Wheat,Kelloggs,90.0,3.0,0.0,2.0,25.0,0
+Oatmeal_Raisin_Crisp,General Mills,130.0,3.0,2.0,10.0,25.0,0
+Post_Nat._Raisin_Bran,Post,120.0,3.0,1.0,14.0,25.0,0
+Product_19,Kelloggs,100.0,3.0,0.0,3.0,100.0,0
+Puffed_Rice,Quaker Oats,50.0,1.0,0.0,0.0,0.0,0
+Puffed_Wheat,Quaker Oats,50.0,2.0,0.0,0.0,0.0,0
+Quaker_Oat_Squares,Quaker Oats,100.0,4.0,1.0,6.0,25.0,0
+Quaker_Oatmeal,Quaker Oats,100.0,5.0,2.0,6.0,0.0,0
+Raisin_Bran,Kelloggs,120.0,3.0,1.0,12.0,25.0,0
+Raisin_Nut_Bran,General Mills,100.0,3.0,2.0,8.0,25.0,0
+Raisin_Squares,Kelloggs,90.0,2.0,0.0,6.0,25.0,0
+Rice_Chex,Ralston Purina,110.0,1.0,0.0,2.0,25.0,0
+Rice_Krispies,Kelloggs,110.0,2.0,0.0,3.0,25.0,0
+Shredded_Wheat,Nabisco,80.0,2.0,0.0,0.0,0.0,0
+Shredded_Wheat_'n'Bran,Nabisco,90.0,3.0,0.0,0.0,0.0,0
+Shredded_Wheat_spoon_size,Nabisco,90.0,3.0,0.0,0.0,0.0,0
+Smacks,Kelloggs,110.0,2.0,1.0,15.0,25.0,0
+Special_K,Kelloggs,110.0,6.0,0.0,3.0,25.0,0
+Strawberry_Fruit_Wheats,Nabisco,90.0,2.0,0.0,5.0,25.0,0
+Total_Corn_Flakes,General Mills,110.0,2.0,1.0,3.0,100.0,0
+Total_Raisin_Bran,General Mills,140.0,3.0,1.0,14.0,100.0,0
+Total_Whole_Grain,General Mills,100.0,3.0,1.0,3.0,100.0,0
+Triples,General Mills,110.0,2.0,1.0,3.0,25.0,0
+Trix,General Mills,110.0,1.0,1.0,12.0,25.0,0
+Wheat_Chex,Ralston Purina,100.0,3.0,1.0,3.0,25.0,0
+Wheaties,General Mills,100.0,3.0,1.0,3.0,25.0,0
+Wheaties_Honey_Gold,General Mills,110.0,2.0,1.0,8.0,25.0,0
