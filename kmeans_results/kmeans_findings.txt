@@ -1,0 +1,27 @@
+
+CEREAL PRODUCT SEGMENTATION
+============================================
+
+Algorithm: KMeans
+
+Original records: 74
+Cereal products analyzed: 74
+Nutritional features: 5
+Missing values imputed: 1
+
+Original dimensions: 5
+Visualization dimensions: 2
+PCA explained variance: 62.66%
+
+Number of clusters: 6
+Noise products: 0
+Coverage: 100.00%
+
+Silhouette Score:
+0.3422
+
+Davies-Bouldin Index:
+0.9649
+
+Calinski-Harabasz Score:
+31.9114

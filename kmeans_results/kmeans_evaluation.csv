@@ -1,0 +1,2 @@
+Algorithm,Number of Clusters,Noise Points,Coverage (%),Silhouette Score,Davies-Bouldin Index,Calinski-Harabasz Score
+KMeans,6,0,100.0,0.3421726398660249,0.9648663863016281,31.911387175465297
