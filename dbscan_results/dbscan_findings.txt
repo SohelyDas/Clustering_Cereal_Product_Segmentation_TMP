@@ -1,0 +1,27 @@
+
+CEREAL PRODUCT SEGMENTATION
+============================================
+
+Algorithm: DBSCAN
+
+Original records: 74
+Cereal products analyzed: 74
+Nutritional features: 5
+Missing values imputed: 1
+
+Original dimensions: 5
+Visualization dimensions: 2
+PCA explained variance: 62.66%
+
+Number of clusters: 2
+Noise products: 2
+Coverage: 97.30%
+
+Silhouette Score:
+0.4015
+
+Davies-Bouldin Index:
+0.9101
+
+Calinski-Harabasz Score:
+17.6052
